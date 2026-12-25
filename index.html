@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOBU HOTEL | Manpower Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>NOBU HOTEL</h2>
+            <p>MANPOWER MANAGEMENT</p>
+        </div>
+
+        <nav>
+            <a href="#" class="active" data-page="dashboard">Dashboard</a>
+            <a href="#" data-page="manpower">Manpower</a>
+            <a href="#" data-page="employees">Employee Details</a>
+            <a href="#" data-page="attendance">Attendance</a>
+            <a href="#" data-page="overtime">Overtime</a>
+            <a href="#" data-page="vacation">On Vacation</a>
+            <a href="#" data-page="applied">Applied Vacation</a>
+            <a href="#" data-page="emergency">Emergency</a>
+            <a href="#" data-page="transferred">Transferred</a>
+            <a href="#" data-page="reminders">Reminders</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            NOBU HOTEL PROJECT<br>
+            Workforce Management
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2 id="page-title">Dashboard Overview</h2>
+                <p>NOBU HOTEL Construction Project</p>
+            </div>
+
+            <button class="notification-btn" id="notification-btn">
+                🔔 <span id="notification-count">0</span>
+            </button>
+        </header>
+
+        <section id="notification-panel" class="notification-panel hidden">
+            <h3>Notifications</h3>
+            <div id="notification-list">No new notifications.</div>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page active-page">
+
+            <div class="welcome">
+                <h1>Welcome to NOBU HOTEL</h1>
+                <p>Construction Workforce Management System</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card blue">
+                    <p>TOTAL MANPOWER</p>
+                    <h1 id="total-manpower-count">0</h1>
+                </div>
+
+                <div class="stat-card orange">
+                    <p>STAFF</p>
+                    <h1 id="staff-count">0</h1>
+                </div>
+
+                <div class="stat-card green">
+                    <p>LABOUR</p>
+                    <h1 id="labour-count">0</h1>
+                </div>
+
+                <div class="stat-card blue">
+                    <p>ON VACATION</p>
+                    <h1 id="vacation-count">0</h1>
+                </div>
+<div class="stat-card orange">
+    <p>APPLIED VACATION</p>
+    <h1 id="applied-count">0</h1>
+</div>
+                <div class="stat-card red">
+                    <p>EMERGENCY</p>
+                    <h1 id="emergency-count">0</h1>
+                </div>
+
+                <div class="stat-card orange">
+                    <p>TRANSFERRED</p>
+                    <h1 id="transferred-count">0</h1>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+                <h3>Project Information</h3>
+                <p>NOBU HOTEL manpower and workforce overview.</p>
+            </div>
+
+        </section>
+
+        <!-- MANPOWER -->
+        <section id="manpower" class="page">
+            <div class="content-card">
+                <h2>NOBU HOTEL Manpower</h2>
+                <div id="manpower-summary"></div>
+            </div>
+        </section>
+
+        <!-- EMPLOYEE DETAILS -->
+        <section id="employees" class="page">
+            <div class="content-card">
+                <h2>Employee Details</h2>
+                <div id="employee-table"></div>
+            </div>
+        </section>
+
+        <!-- EMPLOYEE PROFILE -->
+        <section id="employee-profile" class="page">
+            <div class="content-card">
+                <button id="back-to-employees">← Back to Employees</button>
+                <div id="employee-profile-content">
+                    Select an employee to view profile.
+                </div>
+            </div>
+        </section>
+        <!-- ATTENDANCE EMPLOYEE PROFILE -->
+<section id="attendance-employee-profile" class="page">
+    <div class="content-card">
+        <button id="back-to-attendance">← Back to Attendance</button>
+
+        <div id="attendance-employee-profile-content">
+            Select an employee.
+        </div>
+    </div>
+</section>
+<!-- ATTENDANCE -->
+<section id="attendance" class="page">
+    <div class="content-card">
+        <h2>Attendance Management</h2>
+
+        <input
+            type="text"
+            id="attendance-search"
+            placeholder="Search by ARCO ID or Employee Name..."
+        >
+
+        <div id="attendance-summary"></div>
+    </div>
+</section>
+
+        <!-- OVERTIME -->
+        <section id="overtime" class="page">
+            <div class="content-card">
+                <h2>Overtime Summary</h2>
+                <div id="overtime-summary"></div>
+            </div>
+        </section>
+
+        <!-- OLD SECTIONS -->
+        <section id="vacation" class="page">
+            <div class="content-card">
+                <h2>On Vacation Employees</h2>
+                <div id="vacation-table"></div>
+            </div>
+        </section>
+
+        <section id="applied" class="page">
+            <div class="content-card">
+                <h2>Applied Vacation Employees</h2>
+                <div id="applied-table"></div>
+            </div>
+        </section>
+
+        <section id="emergency" class="page">
+            <div class="content-card">
+                <h2>Emergency Employees</h2>
+                <div id="emergency-table"></div>
+            </div>
+        </section>
+
+        <section id="transferred" class="page">
+            <div class="content-card">
+                <h2>Transferred Employees</h2>
+                <div id="transferred-table"></div>
+            </div>
+        </section>
+
+        <section id="reminders" class="page">
+            <div class="content-card">
+                <h2>Return Reminders</h2>
+                <div id="reminder-table"></div>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
